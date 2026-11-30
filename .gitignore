@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local configuration and secrets
+.env
+.env.local
+.env.*.local
+
+# Logs and generated outputs
+*.log
+output/
+outputs/
+
+# Competition-only materials (must NOT be redistributed)
+# The Scan engine manual is licensed for competition use only.
+submission/manual/*.pdf
+submission/manual/.index_cache.json
+submission/manual/md/
